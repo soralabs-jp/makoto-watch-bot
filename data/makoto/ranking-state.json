@@ -1,9 +1,9 @@
 {
   "currentRankingSummary": {
-    "month": "2026-10",
-    "nominationRank": null,
+    "month": "2026-12",
+    "nominationRank": 2,
     "ratioRank": null,
-    "detectedAt": "2026-11-30T14:50:57.528Z"
+    "detectedAt": "2026-11-30T15:01:05.708Z"
   },
   "rankingSnapshots": [
     {
@@ -411,6 +411,64 @@
           "castName": "りほ"
         }
       ]
+    },
+    {
+      "month": "2026-12",
+      "detectedAt": "2026-11-30T15:01:05.708Z",
+      "nominationTop5": [
+        {
+          "rank": 1,
+          "castNo": 60,
+          "castName": "えみ"
+        },
+        {
+          "rank": 2,
+          "castNo": 75,
+          "castName": "まこと"
+        },
+        {
+          "rank": 3,
+          "castNo": 15,
+          "castName": "ひまり"
+        },
+        {
+          "rank": 4,
+          "castNo": 54,
+          "castName": "りほ"
+        },
+        {
+          "rank": 5,
+          "castNo": 67,
+          "castName": "あかね"
+        }
+      ],
+      "ratioTop5": [
+        {
+          "rank": 1,
+          "castNo": 20,
+          "castName": "まふゆ"
+        },
+        {
+          "rank": 2,
+          "castNo": 17,
+          "castName": "りり"
+        },
+        {
+          "rank": 3,
+          "castNo": 15,
+          "castName": "ひまり"
+        },
+        {
+          "rank": 4,
+          "castNo": 54,
+          "castName": "りほ"
+        },
+        {
+          "rank": 5,
+          "castNo": 60,
+          "castName": "えみ"
+        }
+      ]
     }
   ],
   "notifiedMonths": [
@@ -418,6 +476,7 @@
     "2026-04",
     "2026-05",
     "2026-07",
-    "2026-08"
+    "2026-08",
+    "2026-12"
   ]
 }
