@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T07:06:04.674Z",
+  "fetchedAt": "2026-12-01T07:11:06.943Z",
   "source": {
     "profileUrl": "https://m-surprise.com/profile/?id=4967",
     "rankingUrl": "https://m-surprise.com/ranking/",
@@ -14,15 +14,14 @@
       "waist": "55",
       "hip": "86",
       "size": "B:91(F) W:55 H:86",
-      "personality": "明るい！",
-      "favoriteMusic": "アニソンとか？",
-      "sOrM": "どちらかと言えば S",
-      "hobby": "映画を見る！",
-      "sensitiveSpot": "探してください！",
-      "specialSkill": "泳げる！",
-      "wantNow": "冷蔵庫",
-      "charmPoint": "目",
-      "schoolClub": "水泳"
+      "周りからどんな子って言われる？": "明るい！",
+      "よく褒められるところは？": "アニソンとか？",
+      "仲良くなるとどんな感じ？": "どちらかと言えば S",
+      "どんな話するのが好き？": "映画を見る！",
+      "最近ハマっていることは？": "探してください！",
+      "お休みの日は何してる？": "泳げる！",
+      "好きな食べ物は？": "冷蔵庫",
+      "どんな時が一番幸せ？": "目"
     },
     "texts": {
       "catchcopy": "まことのプロフィール事前予約可",
@@ -182,7 +181,7 @@
       "month": "2026-12",
       "nominationRank": 2,
       "ratioRank": null,
-      "detectedAt": "2026-12-01T07:06:04.631Z"
+      "detectedAt": "2026-12-01T07:11:06.892Z"
     },
     "rankingSnapshots": [
       {
@@ -593,7 +592,7 @@
       },
       {
         "month": "2026-12",
-        "detectedAt": "2026-12-01T07:06:04.631Z",
+        "detectedAt": "2026-12-01T07:11:06.892Z",
         "nominationTop5": [
           {
             "rank": 1,
