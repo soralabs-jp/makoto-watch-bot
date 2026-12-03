@@ -3,7 +3,7 @@
     "month": "2026-12",
     "nominationRank": 2,
     "ratioRank": null,
-    "detectedAt": "2026-12-03T23:26:12.303Z"
+    "detectedAt": "2026-12-03T23:31:39.558Z"
   },
   "rankingSnapshots": [
     {
@@ -414,7 +414,7 @@
     },
     {
       "month": "2026-12",
-      "detectedAt": "2026-12-03T23:26:12.303Z",
+      "detectedAt": "2026-12-03T23:31:39.558Z",
       "nominationTop5": [
         {
           "rank": 1,
