@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T14:56:30.228Z",
+  "fetchedAt": "2026-12-04T15:01:11.577Z",
   "source": {
     "profileUrl": "https://m-surprise.com/profile/?id=4967",
     "rankingUrl": "https://m-surprise.com/ranking/",
@@ -37,11 +37,6 @@
     "https://m-surprise.com/admin/resize.php?pass=cast%2Fimg5_1220231017002.jpg"
   ],
   "schedule": {
-    "2026-12-04": {
-      "type": "work",
-      "start": "10:00",
-      "end": "19:00"
-    },
     "2026-12-05": {
       "type": "off"
     },
@@ -65,6 +60,11 @@
     },
     "2026-12-10": {
       "type": "off"
+    },
+    "2026-12-11": {
+      "type": "work",
+      "start": "10:00",
+      "end": "18:00"
     }
   },
   "diary": [
@@ -179,7 +179,7 @@
       "month": "2026-12",
       "nominationRank": 2,
       "ratioRank": null,
-      "detectedAt": "2026-12-04T14:56:29.785Z"
+      "detectedAt": "2026-12-04T15:01:11.502Z"
     },
     "rankingSnapshots": [
       {
@@ -590,7 +590,7 @@
       },
       {
         "month": "2026-12",
-        "detectedAt": "2026-12-04T14:56:29.785Z",
+        "detectedAt": "2026-12-04T15:01:11.502Z",
         "nominationTop5": [
           {
             "rank": 1,
