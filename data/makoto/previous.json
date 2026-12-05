@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T09:21:33.628Z",
+  "fetchedAt": "2026-12-05T09:26:22.782Z",
   "source": {
     "profileUrl": "https://m-surprise.com/profile/?id=4967",
     "rankingUrl": "https://m-surprise.com/ranking/",
@@ -179,7 +179,7 @@
       "month": "2026-12",
       "nominationRank": 2,
       "ratioRank": null,
-      "detectedAt": "2026-12-05T09:21:33.136Z"
+      "detectedAt": "2026-12-05T09:26:22.756Z"
     },
     "rankingSnapshots": [
       {
@@ -590,7 +590,7 @@
       },
       {
         "month": "2026-12",
-        "detectedAt": "2026-12-05T09:21:33.136Z",
+        "detectedAt": "2026-12-05T09:26:22.756Z",
         "nominationTop5": [
           {
             "rank": 1,
